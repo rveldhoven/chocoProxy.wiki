@@ -4,7 +4,7 @@ Ensure that the following packages are installed and available on your PATH:
 
 Steps:
  - Download and extract the Release.zip from this repository. 
- - Unpack the .zip file and start the chocoUI.exe program.
+ - Unpack the .zip file and start the chocoGUI.exe program.
 
 --OR--
 
@@ -17,6 +17,6 @@ Steps:
  - Download the source. 
  - Build all C++ projects in 'Release' mode in both x86 an x64 builds. 
  - Build chocoUI in Release mode.
- - Copy the C++ DLL files that were generated in the 'Release' directory to 'chocoUI/bin/Release/' folder. 
- - Build the rust project in the 'chocoSocks' folder. Copy the rust executable to the chocoUI/bin/Release/' folder.
- - Start the chocoUI.exe program.
+ - Copy the C++ DLL files that were generated in the 'Release' directory to 'chocoGUI/bin/Release/' folder. 
+ - Build the rust project in the 'chocoSocks/src/' folder. Copy the rust executable from 'chocoSocks/target/' to the chocoGUI/bin/Release/' folder.
+ - Start the chocoGUI.exe program.
