@@ -1,1 +1,1 @@
-Welcome to the chocoProxy wiki!
+Check the pages on the left for information on how to start and use the chocoProxy. Note that the chocoProxy is still in beta, and many features are not yet stable.
